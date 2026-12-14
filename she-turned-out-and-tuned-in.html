@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="sv">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -7,55 +7,96 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+<style>
+body{margin:0}
+a{color:inherit}a:hover{color:#8ff3ff}
+.ch{margin:0 0 14px;font-size:12px;font-weight:500;letter-spacing:.45em;color:#9a9a9a}
+.cv section{break-inside:avoid;margin:0 0 40px}
+.r{display:grid;grid-template-columns:96px minmax(0,1fr);gap:16px;font-size:14px;line-height:1.55;margin-bottom:4px}
+.r span:first-child{color:#9a9a9a}
+.edge{position:fixed;left:0;top:0;bottom:0;width:28px;z-index:20;display:flex;align-items:center;justify-content:center;background:linear-gradient(90deg,rgba(11,11,11,.45),rgba(11,11,11,0))}
+.idx{position:fixed;left:0;top:0;bottom:0;width:540px;box-sizing:border-box;padding:32px 120px 32px 40px;transform:translateX(-100%);transition:transform .35s ease;z-index:30;background:linear-gradient(90deg,rgba(11,11,11,.62) 0%,rgba(11,11,11,.5) 60%,rgba(11,11,11,0) 100%);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);-webkit-mask-image:linear-gradient(90deg,#000 72%,transparent);mask-image:linear-gradient(90deg,#000 72%,transparent);display:flex;flex-direction:column;gap:32px;overflow-y:auto}
+.edge:hover ~ .idx,.idx:hover,.idx:focus-within{transform:none}
+.idx a{text-decoration:none}.idx a:hover{color:#8ff3ff}
+.cell{display:block;padding:0;border:0;background:none;cursor:pointer;min-width:0}
+.cell img,.cell video{display:block;width:100%;object-fit:cover;transition:filter .6s ease}
+.tab{position:fixed;right:0;top:50%;transform:translateY(-50%);z-index:35;border:0;background:linear-gradient(270deg,rgba(11,11,11,.5),rgba(11,11,11,0));color:#9a9a9a;font:inherit;font-size:11px;letter-spacing:.4em;padding:24px 8px;cursor:pointer;writing-mode:vertical-rl}
+.tab:hover{color:#8ff3ff}
+.txt{position:fixed;right:0;top:0;bottom:0;width:min(520px,92vw);box-sizing:border-box;padding:96px 48px 48px 110px;z-index:30;overflow-y:auto;transition:transform .45s ease;background:linear-gradient(270deg,rgba(11,11,11,.72) 0%,rgba(11,11,11,.6) 60%,rgba(11,11,11,0) 100%);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);-webkit-mask-image:linear-gradient(270deg,#000 76%,transparent);mask-image:linear-gradient(270deg,#000 76%,transparent)}
+.upx{position:fixed;right:0;top:0;bottom:0;width:min(520px,92vw);box-sizing:border-box;padding:96px 48px 48px 110px;z-index:32;overflow-y:auto;transition:transform .45s ease;background:linear-gradient(270deg,rgba(11,11,11,.72) 0%,rgba(11,11,11,.6) 60%,rgba(11,11,11,0) 100%);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);-webkit-mask-image:linear-gradient(270deg,#000 76%,transparent);mask-image:linear-gradient(270deg,#000 76%,transparent)}
+.upr{display:grid;grid-template-columns:130px minmax(0,1fr);gap:16px;font-size:15px;line-height:1.55;margin-bottom:10px}.upr span:first-child{color:#9a9a9a}
+.ublink{background:none;border:0;padding:0;font:inherit;color:inherit;cursor:pointer;text-align:left}.ublink:hover{color:#8ff3ff}
+.abx{position:fixed;left:0;right:0;top:0;max-height:80vh;box-sizing:border-box;padding:72px 48px 120px;z-index:33;overflow-y:auto;transition:transform .5s ease;background:linear-gradient(180deg,rgba(11,11,11,.8) 0%,rgba(11,11,11,.66) 70%,rgba(11,11,11,0) 100%);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);-webkit-mask-image:linear-gradient(180deg,#000 78%,transparent);mask-image:linear-gradient(180deg,#000 78%,transparent)}
+.abx a:hover{color:#8ff3ff}
+</style>
+<link rel="stylesheet" href="site.css">
 </head>
-<body class="">
-<div class="edge"><a href="index.html">INDEX</a></div>
-<nav class="idx" aria-label="Index">
-<p class="lbl">WORKS</p>
-<ul>
-<li><a href="cycles.html">Cycles</a></li>
-<li><a href="deep-talk.html">Deep Talk – Spheres in Swiftness</a></li>
-<li><a href="dust-in-your-hands.html">Dust in Your Hands</a></li>
-<li><a href="inna-di-video-light.html">Inna di Video Light</a></li>
-<li><a href="night-wind.html">Night Wind</a></li>
-<li><a href="nowhere-is-here-never-is-now.html">Nowhere is Here Never is Now</a></li>
-<li><a href="places-in-shadow.html">Places in Shadow</a></li>
-<li><a href="reminiscence-of-a-past-future.html">Reminiscence of a Past Future</a></li>
-<li><a href="she-turned-out-and-tuned-in.html" aria-current="page">She Turned Out and Tuned In</a></li>
-<li><a href="techscape-crossing.html">Techscape Crossing</a></li>
-<li><a href="the-green-sun.html">The Green Sun</a></li>
-<li><a href="the-worst-curst-woman.html">The Worst Curst Woman</a></li>
-<li><a href="uterus-city.html">Uterus City</a></li>
-<li><a href="when-life-sucks.html">When Life Suck&#x27;s I Sit Back and Enjoy my Head</a></li>
-<li class="sub"><a href="collage-over-the-years.html">Collage over the years</a></li>
-</ul>
-<div class="more">
-<button type="button" data-open="up">UPCOMING</button>
-<button type="button" data-open="ab">ABOUT / CONTACT</button>
-<a href="cv.html">CV</a>
+<body>
+<div style="font-family: Archivo, 'Helvetica Neue', Arial, sans-serif; background: #0b0b0b; color: #f2f2f2; padding: 32px 48px 120px; box-sizing: border-box">
+<div class="edge"><a href="index.html" style="writing-mode: vertical-rl; transform: rotate(180deg); font-size: 11px; letter-spacing: .4em; color: #9a9a9a; text-decoration: none">INDEX</a></div>
+<nav class="idx" aria-label="Index of works">
+<div>
+<p style="margin: 0 0 16px; font-size: 12px; letter-spacing: .6em; color: #9a9a9a">WORKS</p>
+<div style="display: flex; flex-direction: column; align-items: flex-start; font-size: 18px; line-height: 1.6">
+<a href="cycles.html">Cycles</a>
+<a href="deep-talk.html">Deep Talk – Spheres in Swiftness</a>
+<a href="dust-in-your-hands.html">Dust in Your Hands</a>
+<a href="night-wind.html">Night Wind</a>
+<a href="nowhere-is-here-never-is-now.html">Nowhere is Here Never is Now</a>
+<a href="places-in-shadow.html">Places in Shadow</a>
+<a href="reminiscence-of-a-past-future.html">Reminiscence of a Past Future</a>
+<a href="she-turned-out-and-tuned-in.html">She Turned Out and Tuned In</a>
+<a href="techscape-crossing.html">Techscape Crossing</a>
+<a href="the-green-sun.html">The Green Sun</a>
+<a href="the-worst-curst-woman.html">The Worst Curst Woman</a>
+<a href="uterus-city.html">Uterus City</a>
+<a href="when-life-sucks.html">When Life Suck's I Sit Back and Enjoy my Head</a>
+<a href="inna-di-video-light.html">Inna di Video Light</a>
+<a href="collage-over-the-years.html" style="margin-top: 0.9em">Collage over the years</a>
 </div>
+</div>
+<button type="button" class="ublink" data-open="up" aria-expanded="false" style="margin-top: auto; font-size: 13px; letter-spacing: .08em">UPCOMING</button>
+<button type="button" class="ublink" data-open="ab" aria-expanded="false" style="font-size: 13px; letter-spacing: .08em">ABOUT / CONTACT</button>
+<a href="cv.html" style="font-size: 13px; letter-spacing: .08em">CV</a>
 </nav>
-<aside class="panel right" id="up" aria-label="Upcoming"><h2 class="lbl">UPCOMING</h2>
-<div class="row"><span>8.3.2027</span><span>Nobelfesten · Klockteater</span></div>
-<div class="row"><span>22.5.–27.6.2027</span><span>K17 · Duoutställning, Sibbo, Finland</span></div>
-<div class="row"><span>7.1.–29.1.2028</span><span>Galleria Sculptor · Helsingfors</span></div>
-</aside>
-<aside class="panel top" id="ab" aria-label="About and contact"><div class="abin"><h2 class="lbl">ABOUT / CONTACT</h2><div><p class="bio">Anna Rokka (f. 1986 i Delsbo, Sverige) är verksam i Helsingfors och är en bildkonstnär som fokuserar på installation men även arbetar med skulptur, videokonst, videoinstallation, performance, måleri och kostymdesign. Rokka observerar arkitektoniska dimensioner och formar verket i direkt relation till kroppens närvaro och sinnen. Ett experimentellt förhållningssätt kännetecknar det konstnärliga arbetssättet – samspelet mellan kaos, impulsivitet och sinnlig utforskning. Rokka har visat sina verk på såväl gallerier som museer, bland annat HAM, Skulptor och Sinne i Helsingfors samt MACRO Testaccio i Rom. Rokka tilldelades Raimo Utriainen konststiftelses årliga skulptörpris 2015.</p><p class="links"><a href="https://www.annarokka.com">www.annarokka.com</a><br>
+<aside class="abx" aria-label="About and contact" id="ab">
+<div style="max-width: 1000px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 24px 64px">
+<h2 style="flex: 0 0 auto; margin: 6px 0 0; font-size: 12px; font-weight: 500; letter-spacing: .4em; color: #9a9a9a">ABOUT / CONTACT</h2>
+<div style="flex: 1 1 520px; min-width: 0">
+<p style="margin: 0; font-size: 20px; line-height: 1.55">Anna Rokka (f. 1986 i Delsbo, Sverige) är verksam i Helsingfors och är en bildkonstnär som fokuserar på installation men även arbetar med skulptur, videokonst, videoinstallation, performance, måleri och kostymdesign. Rokka observerar arkitektoniska dimensioner och formar verket i direkt relation till kroppens närvaro och sinnen. Ett experimentellt förhållningssätt kännetecknar det konstnärliga arbetssättet – samspelet mellan kaos, impulsivitet och sinnlig utforskning. Rokka har visat sina verk på såväl gallerier som museer, bland annat HAM, Skulptor och Sinne i Helsingfors samt MACRO Testaccio i Rom. Rokka tilldelades Raimo Utriainen konststiftelses årliga skulptörpris 2015.</p>
+<p style="margin: 28px 0 0; font-size: 15px; line-height: 1.8"><a href="https://www.annarokka.com">www.annarokka.com</a><br>
 <a href="https://www.instagram.com/4rt_4nna2okka/">Instagram @4rt_4nna2okka</a><br>
-<a href="mailto:annarokka@gmail.com">annarokka@gmail.com</a> · +358 44 952 6882</p></div></div></aside>
-<main class="workpage">
-<figure class="work"><button type="button" class="ph" aria-label="Show in colour"><img src="images/she-turned-out-and-tuned-in.jpg" alt="The artist kneeling in a green and violet installation"></button></figure>
-<p class="credit">Foto: Anna Rokka, Aukusti Heinonen</p>
-</main>
-<button type="button" class="tab" data-open="txt">TEXT</button>
-<aside class="panel right" id="txt" aria-label="Text about the work">
-<h1 class="wt">She Turned Out and Tuned In</h1>
-<p class="meta">Installation · 2021 · Kiasma collection</p>
-<p>Installation: water, one A4 sheet, nylon fabric, rope, UV lamp, lava stone, movement sensor, fan, glassworks (design A. Rokka, technical skills Erno Kettunen).</p>
-<p>The artwork is part of the permanent collection of Kiasma Museum of Contemporary Art.</p>
-<p>Photo credits: Anna Rokka. Full view image by Aukusti Heinonen.</p>
+<a href="mailto:annarokka@gmail.com">annarokka@gmail.com</a> · +358 44 952 6882</p>
+</div>
+</div>
 </aside>
+<aside class="upx" aria-label="Upcoming" id="up">
+<h2 style="margin: 0 0 24px; font-size: 12px; font-weight: 500; letter-spacing: .4em; color: #9a9a9a">UPCOMING</h2>
+<div class="upr"><span>8.3.2027</span><span>Nobelfesten · Klockteater</span></div>
+<div class="upr"><span>22.5.–27.6.2027</span><span>K17 · Duoutställning, Sibbo, Finland</span></div>
+</aside>
+
+
+<main style="max-width: 1280px; margin: 96px auto 0">
+<div style="display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 16px; align-items: start">
+<button class="cell" type="button" aria-label="Show in colour: The artist kneeling in a green and violet installation" style="grid-column: 1 / 8; grid-row: 1"><img src="images/she-turned-out-and-tuned-in-1.jpg" alt="Translucent tent over a green-lit floor in violet light" style="aspect-ratio: 1080 / 650"></button>
+<button class="cell" type="button" aria-label="Show in colour: Pink glass sculpture of a uterus" style="grid-column: 8 / 13; grid-row: 1; align-self: end; margin-top: 18%"><img src="images/she-turned-out-and-tuned-in-2.jpg" alt="Pink glass sculpture of a uterus" style="aspect-ratio: 3 / 4"></button>
+</div>
+<p style="margin: 20px 0 0; font-size: 12px; color: #8a8a8a">Foto: Anna Rokka, Aukusti Heinonen</p>
+</main>
+
+<button class="tab" type="button" data-open="txt" aria-expanded="false">TEXT</button>
+<aside class="txt" aria-label="Text om verket" id="txt">
+<h2 style="margin: 0 0 8px; font-size: 28px; font-weight: 700; line-height: 1.1">She Turned Out and Tuned In</h2>
+<p style="margin: 0 0 32px; font-size: 13px; line-height: 1.6; color: #9a9a9a">Installation · 2021 · Kiasma collection</p>
+<div style="font-size: 16px; line-height: 1.65; color: #f2f2f2">
+<p style="margin: 0 0 16px">Installation: water, one A4 sheet, nylon fabric, rope, UV lamp, lava stone, movement sensor, fan, glassworks (design A. Rokka, technical skills Erno Kettunen).</p>
+<p style="margin: 0 0 16px">The artwork is part of the permanent collection of Kiasma Museum of Contemporary Art.</p>
+<p style="margin: 0 0 16px">Photo credits: Anna Rokka. Full view image by Aukusti Heinonen.</p>
+</div>
+</aside>
+
+</div>
 <script src="site.js"></script>
 </body>
 </html>

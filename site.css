@@ -1,0 +1,29 @@
+/* Shared rules for all pages */
+html{background:#0b0b0b}
+body{margin:0;background:#0b0b0b}
+/* Sliding fields start closed; site.js adds .open */
+.txt,.upx{transform:translateX(100%)}
+.abx{transform:translateY(-105%)}
+.txt.open,.upx.open,.abx.open{transform:none}
+/* Images are black and white until clicked */
+.cell img,.cell video{filter:grayscale(1) contrast(1.12)}
+.cell.on img,.cell.on video{filter:none}
+/* Video documentation fades in when scrolled to */
+.reveal{opacity:0;transform:translateY(40px)}
+.reveal.seen{opacity:1;transform:none}
+/* Touch screens: the index opens with a tap, not hover */
+html.touch .edge:hover ~ .idx,html.touch .idx:hover,html.touch .idx:focus-within{transform:translateX(-100%)}
+html.touch .idx.show{transform:none !important}
+/* Phones and small screens */
+@media (max-width: 760px){
+  body > div{padding-left:24px !important;padding-right:24px !important}
+  main{margin-top:56px !important}
+  main > div[style*="grid-template-columns"]{display:block !important}
+  main > div[style*="grid-template-columns"] > .cell{margin:0 0 16px !important}
+  main > div[style*="columns:"]{columns:1 !important}
+  .cell img{height:auto !important}
+  .idx{width:88vw;padding:28px 40px 28px 32px}
+  .txt,.upx{padding:72px 28px 40px 48px}
+  .abx{padding:56px 24px 96px}
+  .r,.upr,.up{grid-template-columns:96px minmax(0,1fr) !important}
+}
