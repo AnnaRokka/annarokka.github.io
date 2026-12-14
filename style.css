@@ -1,0 +1,67 @@
+/* Anna Rokka – light version */
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#000;color:#f2f2f2;font-family:Archivo,"Helvetica Neue",Arial,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+a:hover,button:hover{color:#8ff3ff}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer;text-align:left}
+ul{list-style:none;margin:0;padding:0}
+.lbl{margin:0 0 18px;font-size:12px;font-weight:500;letter-spacing:.45em;color:#9a9a9a}
+.gap{margin-top:48px}
+
+/* start page */
+.hero{position:fixed;inset:0;background-size:cover;background-position:center;filter:grayscale(1) contrast(1.15) brightness(.42);z-index:-1}
+.home{min-height:100vh;display:flex;flex-direction:column;justify-content:flex-end;padding:64px 48px 56px;max-width:1100px}
+.wk li{font-size:24px;line-height:1.5}
+.wk li.sub,.idx li.sub{margin-top:.9em}
+.wk{animation:sweep 1.4s cubic-bezier(.2,.7,.2,1) .4s both}
+@keyframes sweep{from{transform:translateX(-110%);opacity:0}to{transform:none;opacity:1}}
+.home-page .edge,.home-page .idx{display:none}
+
+/* index edge + slide-in list */
+.edge{position:fixed;left:0;top:0;bottom:0;width:28px;z-index:20;display:flex;align-items:center;justify-content:center;background:linear-gradient(90deg,rgba(11,11,11,.45),rgba(11,11,11,0))}
+.edge a{writing-mode:vertical-rl;transform:rotate(180deg);font-size:11px;letter-spacing:.4em;color:#9a9a9a}
+.idx{position:fixed;left:0;top:0;bottom:0;width:540px;max-width:92vw;padding:32px 120px 32px 40px;z-index:30;overflow-y:auto;display:flex;flex-direction:column;gap:32px;transform:translateX(-100%);transition:transform .35s ease;background:linear-gradient(90deg,rgba(11,11,11,.62),rgba(11,11,11,.5) 60%,rgba(11,11,11,0));-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);-webkit-mask-image:linear-gradient(90deg,#000 72%,transparent);mask-image:linear-gradient(90deg,#000 72%,transparent)}
+.edge:hover~.idx,.idx:hover,.idx:focus-within{transform:none}
+.idx li{font-size:18px;line-height:1.6}
+.idx [aria-current]{color:#8ff3ff}
+.more{margin-top:auto;display:flex;flex-direction:column;gap:6px;font-size:13px;letter-spacing:.08em}
+
+/* sliding panels */
+.panel{position:fixed;z-index:32;overflow-y:auto;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);transition:transform .45s ease}
+.panel.right{right:0;top:0;bottom:0;width:min(560px,94vw);padding:96px 48px 64px 110px;transform:translateX(100%);background:linear-gradient(270deg,rgba(11,11,11,.78),rgba(11,11,11,.64) 65%,rgba(11,11,11,0));-webkit-mask-image:linear-gradient(270deg,#000 80%,transparent);mask-image:linear-gradient(270deg,#000 80%,transparent)}
+.panel.top{left:0;right:0;top:0;max-height:80vh;padding:72px 48px 120px;transform:translateY(-105%);background:linear-gradient(180deg,rgba(11,11,11,.8),rgba(11,11,11,.66) 70%,rgba(11,11,11,0));-webkit-mask-image:linear-gradient(180deg,#000 78%,transparent);mask-image:linear-gradient(180deg,#000 78%,transparent)}
+.panel.open{transform:none}
+.abin{max-width:1000px;margin:0 auto;display:flex;flex-wrap:wrap;gap:24px 64px}
+.abin>div{flex:1 1 520px;min-width:0}
+.bio{margin:0;font-size:18px;line-height:1.6}
+.links{margin:24px 0 0;font-size:15px;line-height:1.8}
+.row,.r{display:grid;grid-template-columns:120px minmax(0,1fr);gap:16px;font-size:14px;line-height:1.55;margin-bottom:8px}
+.row span:first-child,.r span:first-child{color:#9a9a9a}
+.panel p{font-size:16px;line-height:1.65;margin:0 0 16px}
+.wt{margin:0 0 8px;font-size:28px;line-height:1.1}
+.panel .meta{font-size:13px;color:#9a9a9a;margin-bottom:32px}
+.ch{margin:24px 0 10px;font-size:11px;font-weight:500;letter-spacing:.35em;color:#9a9a9a}
+.tab{position:fixed;right:0;top:50%;transform:translateY(-50%);z-index:35;writing-mode:vertical-rl;font-size:11px;letter-spacing:.4em;color:#9a9a9a;padding:24px 8px;background:linear-gradient(270deg,rgba(11,11,11,.5),rgba(11,11,11,0))}
+
+/* work page: one image, black & white until clicked */
+.workpage{max-width:1280px;margin:0 auto;padding:96px 48px 120px}
+.work{margin:0}
+.ph{display:block;width:100%}
+.ph img{display:block;width:100%;height:auto;max-height:86vh;object-fit:contain;filter:grayscale(1) contrast(1.12);transition:filter .6s ease}
+.ph.on img{filter:none}
+.credit{margin:20px 0 0;font-size:12px;color:#8a8a8a}
+
+/* cv */
+.cvpage{max-width:1280px;margin:0 auto;padding:96px 48px 120px}
+.big{margin:0 0 56px;font-size:clamp(48px,7vw,96px);line-height:1}
+.cvpage section{display:flex;flex-wrap:wrap;gap:16px 48px;padding:36px 0;border-top:1px solid #2a2a2a}
+.cvpage .ch{flex:0 0 300px;margin:4px 0 0;font-size:12px;letter-spacing:.4em}
+.cvpage .ents{flex:1 1 560px;min-width:0}
+.cvpage .r{grid-template-columns:110px minmax(0,1fr);gap:20px;font-size:15px}
+
+@media (max-width:700px){
+ .home,.workpage,.cvpage{padding-left:40px;padding-right:20px}
+ .wk li{font-size:20px}
+ .panel.right{padding-left:56px}
+}
