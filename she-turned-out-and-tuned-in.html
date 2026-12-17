@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="sv">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -20,7 +20,10 @@ a{color:inherit}a:hover{color:#8ff3ff}
 .idx a{text-decoration:none}.idx a:hover{color:#8ff3ff}
 .cell{display:block;padding:0;border:0;background:none;cursor:pointer;min-width:0}
 .cell img,.cell video{display:block;width:100%;object-fit:cover;transition:filter .6s ease}
-.tab{position:fixed;right:0;top:50%;transform:translateY(-50%);z-index:35;border:0;background:linear-gradient(270deg,rgba(11,11,11,.5),rgba(11,11,11,0));color:#9a9a9a;font:inherit;font-size:11px;letter-spacing:.4em;padding:24px 8px;cursor:pointer;writing-mode:vertical-rl}
+.cell:hover img,.cell:hover video,.cell:focus-visible img{filter:none !important}
+.tab{position:fixed;right:0;top:0;bottom:0;width:28px;z-index:35;border:0;padding:0;margin:0;background:linear-gradient(270deg,rgba(11,11,11,.45),rgba(11,11,11,0));color:#9a9a9a;font:inherit;font-size:11px;letter-spacing:.4em;cursor:default;writing-mode:vertical-rl;text-align:center}
+.txt{transform:translateX(100%)}
+.tab:hover ~ .txt,.txt:hover,.txt:focus-within{transform:none}
 .tab:hover{color:#8ff3ff}
 .txt{position:fixed;right:0;top:0;bottom:0;width:min(520px,92vw);box-sizing:border-box;padding:96px 48px 48px 110px;z-index:30;overflow-y:auto;transition:transform .45s ease;background:linear-gradient(270deg,rgba(11,11,11,.72) 0%,rgba(11,11,11,.6) 60%,rgba(11,11,11,0) 100%);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);-webkit-mask-image:linear-gradient(270deg,#000 76%,transparent);mask-image:linear-gradient(270deg,#000 76%,transparent)}
 .upx{position:fixed;right:0;top:0;bottom:0;width:min(520px,92vw);box-sizing:border-box;padding:96px 48px 48px 110px;z-index:32;overflow-y:auto;transition:transform .45s ease;background:linear-gradient(270deg,rgba(11,11,11,.72) 0%,rgba(11,11,11,.6) 60%,rgba(11,11,11,0) 100%);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);-webkit-mask-image:linear-gradient(270deg,#000 76%,transparent);mask-image:linear-gradient(270deg,#000 76%,transparent)}
@@ -38,21 +41,20 @@ a{color:inherit}a:hover{color:#8ff3ff}
 <div>
 <p style="margin: 0 0 16px; font-size: 12px; letter-spacing: .6em; color: #9a9a9a">WORKS</p>
 <div style="display: flex; flex-direction: column; align-items: flex-start; font-size: 18px; line-height: 1.6">
+<a href="places-in-shadow.html">Places in Shadow</a>
+<a href="techscape-crossing.html">Techscape Crossing</a>
+<a href="night-wind.html">Night Wind</a>
+<a href="the-green-sun.html">The Green Sun</a>
+<a href="she-turned-out-and-tuned-in.html">She Turned Out and Tuned In</a>
+<a href="uterus-city.html">Uterus City</a>
 <a href="cycles.html">Cycles</a>
 <a href="deep-talk.html">Deep Talk – Spheres in Swiftness</a>
-<a href="dust-in-your-hands.html">Dust in Your Hands</a>
-<a href="night-wind.html">Night Wind</a>
-<a href="nowhere-is-here-never-is-now.html">Nowhere is Here Never is Now</a>
-<a href="places-in-shadow.html">Places in Shadow</a>
 <a href="reminiscence-of-a-past-future.html">Reminiscence of a Past Future</a>
-<a href="she-turned-out-and-tuned-in.html">She Turned Out and Tuned In</a>
-<a href="techscape-crossing.html">Techscape Crossing</a>
-<a href="the-green-sun.html">The Green Sun</a>
+<a href="dust-in-your-hands.html">Dust in Your Hands</a>
+<a href="nowhere-is-here-never-is-now.html">Nowhere is Here Never is Now</a>
 <a href="the-worst-curst-woman.html">The Worst Curst Woman</a>
-<a href="uterus-city.html">Uterus City</a>
 <a href="when-life-sucks.html">When Life Suck's I Sit Back and Enjoy my Head</a>
-<a href="inna-di-video-light.html">Inna di Video Light</a>
-<a href="collage-over-the-years.html" style="margin-top: 0.9em">Collage over the years</a>
+<a href="collage-over-the-years.html" style="margin-top: 0.9em">Overview over the years</a>
 </div>
 </div>
 <button type="button" class="ublink" data-open="up" aria-expanded="false" style="margin-top: auto; font-size: 13px; letter-spacing: .08em">UPCOMING</button>
@@ -63,7 +65,7 @@ a{color:inherit}a:hover{color:#8ff3ff}
 <div style="max-width: 1000px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 24px 64px">
 <h2 style="flex: 0 0 auto; margin: 6px 0 0; font-size: 12px; font-weight: 500; letter-spacing: .4em; color: #9a9a9a">ABOUT / CONTACT</h2>
 <div style="flex: 1 1 520px; min-width: 0">
-<p style="margin: 0; font-size: 20px; line-height: 1.55">Anna Rokka (f. 1986 i Delsbo, Sverige) är verksam i Helsingfors och är en bildkonstnär som fokuserar på installation men även arbetar med skulptur, videokonst, videoinstallation, performance, måleri och kostymdesign. Rokka observerar arkitektoniska dimensioner och formar verket i direkt relation till kroppens närvaro och sinnen. Ett experimentellt förhållningssätt kännetecknar det konstnärliga arbetssättet – samspelet mellan kaos, impulsivitet och sinnlig utforskning. Rokka har visat sina verk på såväl gallerier som museer, bland annat HAM, Skulptor och Sinne i Helsingfors samt MACRO Testaccio i Rom. Rokka tilldelades Raimo Utriainen konststiftelses årliga skulptörpris 2015.</p>
+<p style="margin: 0; font-size: 20px; line-height: 1.55">Anna Rokka (b. 1986 in Delsbo, Sweden) is a visual artist based in Helsinki. Her focus is installation, but she also works with sculpture, video art, video installation, performance, painting and costume design. Rokka observes architectural dimensions and shapes each work in direct relation to the presence and senses of the body. Her way of working is experimental – an interplay of chaos, impulsiveness and sensory exploration. Rokka has shown her work in galleries and museums, among them HAM, Sculptor and Sinne in Helsinki and MACRO Testaccio in Rome. In 2015 she received the annual sculpture prize of the Raimo Utriainen Art Foundation.</p>
 <p style="margin: 28px 0 0; font-size: 15px; line-height: 1.8"><a href="https://www.annarokka.com">www.annarokka.com</a><br>
 <a href="https://www.instagram.com/4rt_4nna2okka/">Instagram @4rt_4nna2okka</a><br>
 <a href="mailto:annarokka@gmail.com">annarokka@gmail.com</a> · +358 44 952 6882</p>
@@ -72,21 +74,21 @@ a{color:inherit}a:hover{color:#8ff3ff}
 </aside>
 <aside class="upx" aria-label="Upcoming" id="up">
 <h2 style="margin: 0 0 24px; font-size: 12px; font-weight: 500; letter-spacing: .4em; color: #9a9a9a">UPCOMING</h2>
-<div class="upr"><span>8.3.2027</span><span>Nobelfesten · Klockteater</span></div>
-<div class="upr"><span>22.5.–27.6.2027</span><span>K17 · Duoutställning, Sibbo, Finland</span></div>
+<div class="upr"><span>8.3.2027</span><span>Nobelfesten · Set design, Klockteatern, with a newly written text by Sara Razai</span></div>
+<div class="upr"><span>22.5.–27.6.2027</span><span>K17 · Duo exhibition with Kristin Wiking, Sipoo</span></div>
 </aside>
 
 
 <main style="max-width: 1280px; margin: 96px auto 0">
 <div style="display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 16px; align-items: start">
-<button class="cell" type="button" aria-label="Show in colour: The artist kneeling in a green and violet installation" style="grid-column: 1 / 8; grid-row: 1"><img src="images/she-turned-out-and-tuned-in-1.jpg" alt="Translucent tent over a green-lit floor in violet light" style="aspect-ratio: 1080 / 650"></button>
-<button class="cell" type="button" aria-label="Show in colour: Pink glass sculpture of a uterus" style="grid-column: 8 / 13; grid-row: 1; align-self: end; margin-top: 18%"><img src="images/she-turned-out-and-tuned-in-2.jpg" alt="Pink glass sculpture of a uterus" style="aspect-ratio: 3 / 4"></button>
+<button class="cell" type="button" aria-label="Show in colour: The artist kneeling in a green and violet installation" style="grid-column: 1 / 8; grid-row: 1"><img src="images/she-turned-out-and-tuned-in-bff675.jpg" alt="Translucent tent over a green-lit floor in violet light" style="aspect-ratio: 1080 / 650"></button>
+<button class="cell" type="button" aria-label="Show in colour: Pink glass sculpture of a uterus" style="grid-column: 8 / 13; grid-row: 1; align-self: end; margin-top: 18%"><img src="images/she-turned-out-and-tuned-in-5c4549.jpg" alt="Pink glass sculpture of a uterus" style="aspect-ratio: 3 / 4"></button>
 </div>
 <p style="margin: 20px 0 0; font-size: 12px; color: #8a8a8a">Foto: Anna Rokka, Aukusti Heinonen</p>
 </main>
 
-<button class="tab" type="button" data-open="txt" aria-expanded="false">TEXT</button>
-<aside class="txt" aria-label="Text om verket" id="txt">
+<button class="tab" type="button" aria-label="Text">TEXT</button>
+<aside class="txt" aria-label="Text om verket">
 <h2 style="margin: 0 0 8px; font-size: 28px; font-weight: 700; line-height: 1.1">She Turned Out and Tuned In</h2>
 <p style="margin: 0 0 32px; font-size: 13px; line-height: 1.6; color: #9a9a9a">Installation · 2021 · Kiasma collection</p>
 <div style="font-size: 16px; line-height: 1.65; color: #f2f2f2">

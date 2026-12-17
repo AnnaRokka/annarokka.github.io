@@ -25,7 +25,9 @@ cells.forEach(function (c) {
 document.querySelectorAll('.reveal').forEach(function (s) {
   if (!('IntersectionObserver' in window)) { s.classList.add('seen'); return; }
   var io = new IntersectionObserver(function (es) {
-    if (es.some(function (e) { return e.isIntersecting; })) { s.classList.add('seen'); io.disconnect(); }
+    var on = es.some(function (e) { return e.isIntersecting; });
+    if (on) s.classList.add('seen');
+    document.querySelectorAll('.vcue').forEach(function (c) { c.classList.toggle('away', on); });
   }, { threshold: 0.25 });
   io.observe(s);
 });
@@ -34,6 +36,14 @@ var edge = document.querySelector('.edge'), idx = document.querySelector('.idx')
 function isTouch() { return root.classList.contains('touch'); }
 if (window.matchMedia('(hover: none)').matches) root.classList.add('touch');
 window.addEventListener('touchstart', function () { root.classList.add('touch'); }, { once: true, passive: true });
+// On touch screens the TEXT field opens and closes with a tap on the right edge
+var tab = document.querySelector('.tab'), txt = document.querySelector('.txt');
+if (tab && txt) {
+  tab.addEventListener('click', function () { if (isTouch()) txt.classList.toggle('show'); });
+  document.addEventListener('click', function (e) {
+    if (txt.classList.contains('show') && !txt.contains(e.target) && !tab.contains(e.target)) txt.classList.remove('show');
+  });
+}
 if (edge && idx) {
   edge.querySelector('a').addEventListener('click', function (e) {
     if (!isTouch()) return;

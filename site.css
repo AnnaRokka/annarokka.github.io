@@ -14,6 +14,10 @@ body{margin:0;background:#0b0b0b}
 /* Touch screens: the index opens with a tap, not hover */
 html.touch .edge:hover ~ .idx,html.touch .idx:hover,html.touch .idx:focus-within{transform:translateX(-100%)}
 html.touch .idx.show{transform:none !important}
+html.touch .tab:hover ~ .txt,html.touch .txt:hover,html.touch .txt:focus-within{transform:translateX(100%)}
+html.touch .txt.show{transform:none !important}
+/* VIDEO DOCUMENTATION hides while the video is in view */
+.vcue.away{opacity:0;pointer-events:none}
 /* Phones and small screens */
 @media (max-width: 760px){
   body > div{padding-left:24px !important;padding-right:24px !important}
@@ -21,6 +25,7 @@ html.touch .idx.show{transform:none !important}
   main > div[style*="grid-template-columns"]{display:block !important}
   main > div[style*="grid-template-columns"] > .cell{margin:0 0 16px !important}
   main > div[style*="columns:"]{columns:1 !important}
+  main > .ovcols{display:block !important}
   .cell img{height:auto !important}
   .idx{width:88vw;padding:28px 40px 28px 32px}
   .txt,.upx{padding:72px 28px 40px 48px}
